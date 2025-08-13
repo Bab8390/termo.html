@@ -1,45 +1,108 @@
-<!--
-  Hit RUN to see this project in action!
-  
-  This project will auto-refresh as you edit the HTML, CSS and JS. See README.md for more info (including how to disable auto-refresh and install packages).
--->
-
 <!DOCTYPE html>
-<html>
 
+<html lang="pt-br">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>Replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Owlficina: Termo</title>
 </head>
-
 <body>
-  <main>
-    <h1 class="title">Welcome to HTML on Replit!</h1>
-    <p class="description">Get started by editing
-      <code class="code">index.html</code>. The webview will auto-refresh as you edit! (See <code
-        class="code">README.md</code> if you want to
-      disable auto-refresh.)
-    </p>
+	<!-- TÍTULO DO HEADER -->
+    <h1>Termo</h1>
+	
+	<main>
 
-    <section class="grid">
-      <a href="https://replit.com/learn" class='card'>
-        <h2>Learn &rarr;</h2>
-        <p>Find tutorials on Replit to learn more.</p>
-      </a>
+	<!-- GRADE DE TENTATIVAS DE PALAVRAS -->
+        <div id="grade-do-jogo">
+		
+		<!-- LINHAS INDIVIDUAIS - identificadas pelo contador LN -->
+            <div id="L0" class="linha">
+                <input id="L0" class="letra" maxlength="1"></input>
+                <input id="L1" class="letra" maxlength="1"></input>
+                <input id="L2" class="letra" maxlength="1"></input>
+                <input id="L3" class="letra" maxlength="1"></input>
+                <input id="L4" class="letra" maxlength="1"></input>
+            </div>
+            <div id="L1" class="linha">
+                <input id="L0" class="letra espera" maxlength="1"></input>
+                <input id="L1" class="letra espera" maxlength="1"></input>
+                <input id="L2" class="letra espera" maxlength="1"></input>
+                <input id="L3" class="letra espera" maxlength="1"></input>
+                <input id="L4" class="letra espera" maxlength="1"></input>
+            </div>
+            <div id="L2" class="linha">
+                <input id="L0" class="letra espera" maxlength="1"></input>
+                <input id="L1" class="letra espera" maxlength="1"></input>
+                <input id="L2" class="letra espera" maxlength="1"></input>
+                <input id="L3" class="letra espera" maxlength="1"></input>
+                <input id="L4" class="letra espera" maxlength="1"></input>
+            </div>
+            <div id="L3" class="linha">
+                <input id="L0" class="letra espera" maxlength="1"></input>
+                <input id="L1" class="letra espera" maxlength="1"></input>
+                <input id="L2" class="letra espera" maxlength="1"></input>
+                <input id="L3" class="letra espera" maxlength="1"></input>
+                <input id="L4" class="letra espera" maxlength="1"></input>
+            </div>
+            <div id="L4" class="linha">
+                <input id="L0" class="letra espera" maxlength="1"></input>
+                <input id="L1" class="letra espera" maxlength="1"></input>
+                <input id="L2" class="letra espera" maxlength="1"></input>
+                <input id="L3" class="letra espera" maxlength="1"></input>
+                <input id="L4" class="letra espera" maxlength="1"></input>
+            </div>
+            <div id="L5" class="linha">
+                <input id="L0" class="letra espera" maxlength="1"></input>
+                <input id="L1" class="letra espera" maxlength="1"></input>
+                <input id="L2" class="letra espera" maxlength="1"></input>
+                <input id="L3" class="letra espera" maxlength="1"></input>
+                <input id="L4" class="letra espera" maxlength="1"></input>
+            </div>
+        </div>
+        
+		
 
-      <a href="https://docs.replit.com/category/deployments" class='card'>
-        <h2>Deploy &rarr;</h2>
-        <p>
-          After you are happy with this app, deploy it on Replit!
-        </p>
-      </a>
-    </section>
-  </main>
-
-  <script type="module" src="script.js"></script>
-
+        <div id="teclado-do-jogo">
+            <div class="linha">
+                <button class="teclado">Q</button>
+                <button class="teclado">W</button>
+                <button class="teclado">E</button>
+                <button class="teclado">R</button>
+                <button class="teclado">T</button>
+                <button class="teclado">Y</button>
+                <button class="teclado">U</button>
+                <button class="teclado">I</button>
+                <button class="teclado">O</button>
+                <button class="teclado">P</button>
+            </div>
+            <div class="linha">
+                <button class="teclado">A</button>
+                <button class="teclado">S</button>
+                <button class="teclado">D</button>
+                <button class="teclado">F</button>
+                <button class="teclado">G</button>
+                <button class="teclado">H</button>
+                <button class="teclado">J</button>
+                <button class="teclado">K</button>
+                <button class="teclado">L</button>
+                <button class="backspace">
+                    DELETE
+                </button>
+            </div>
+            <div class="linha">
+                <button class="teclado">Z</button>
+                <button class="teclado">X</button>
+                <button class="teclado">C</button>
+                <button class="teclado">V</button>
+                <button class="teclado">B</button>
+                <button class="teclado">N</button>
+                <button class="teclado">M</button>
+				<button class="enter">
+                    ENTER
+                </button>
+            </div>
+        </div>
+	</main>
 </body>
-
 </html>
