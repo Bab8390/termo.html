@@ -52,8 +52,10 @@ function verificarStatus() {
     let status = [];
 
     // Verifica se o jogo foi vencido
-    let status_do_jogo = true;
-
+    let status_do_jogo = false;
+    if(status == true){
+        alert("Parabéns, você acertou o comando secreto!")
+    }
     // Verifica cada letra da tentativa
     inputs.forEach((input, index) => {
         const letraDigitada = input.value.toUpperCase(); // Considera a letra digitada
