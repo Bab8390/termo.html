@@ -8,9 +8,19 @@ const estadoDoJogo = [
   ['', '', '', '', '']  // Tentativa 6
 ];
 
-// Palavra secreta: PETSI
-const palavraSecreta = ['P', 'E', 'T', 'S', 'I'];
+// banco de palavras dos comandos de programação disponíveis
+const comandos5Letras = [
+"print", "raise", "yield", "super", "throw", "unset", "begin", "retry", "const", "defer", "match", "crate", "class", "guard","float", "final", "union", "while", "yield", "await", "break", "catch", "const", "debug", "switch", "grant"
+];
 
+// Função vai escolher um comando aleatório da lista
+function escolherComandoAleatorio(lista) {
+    const comando = lista[Math.floor(Math.random() * lista.length)];
+    return comando.toUpperCase().split('');
+}
+
+// Define palavra secreta aleatória
+const palavraSecreta = escolherComandoAleatorio(comandos5Letras);
 // Contadores
 let tentativaAtual = 0; // Começa na primeira linha (índice 0)
 let letraAtual = 0;    // Começa na primeira coluna (índice 0)
