@@ -1,14 +1,15 @@
 body {
   background-color: #6e5c62;
   font-family: sans-serif;
+  background-image: url('https://coodesh.com/blog/wp-content/uploads/2021/03/o-que-e-codar.jpg')
 }
 
 /* Centralizando o conteúdo principal */
 main{
-display: flex;
-flex-direction: column;
-align-items: center;
-justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 h1 {
@@ -35,14 +36,14 @@ align-items: center;
   font-size: 2rem;
   text-transform: uppercase;
   color: white;
-background-color: #4c4347;
-border: none; /* Removendo borda padrão do botão */
+  background-color: #4c4347;
+  border: none; /* Removendo borda padrão do botão */
   border-radius: 5px;
 }
 
 .backspace, .enter {
-background-color: #4c4347;
-border: none; /* Removendo borda padrão do botão */
+  background-color: #4c4347;
+  border: none; /* Removendo borda padrão do botão */
   border-radius: 5px;
   padding: 0 16px;
 color: white;
