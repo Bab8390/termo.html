@@ -50,12 +50,8 @@ function verificarStatus() {
 
     // Lista para armazenar os status das letras
     let status = [];
+    let letrasCorretas = 0;
 
-    // Verifica se o jogo foi vencido
-    let status_do_jogo = false;
-    if(status == true){
-        alert("Parabéns, você acertou o comando secreto!")
-    }
     // Verifica cada letra da tentativa
     inputs.forEach((input, index) => {
         const letraDigitada = input.value.toUpperCase(); // Considera a letra digitada
@@ -65,23 +61,28 @@ function verificarStatus() {
         if (letraDigitada === letraSecreta) {
             input.classList.add('correta');
             status.push('correta');
+            letrasCorretas++;
         } else if (palavraSecreta.includes(letraDigitada)) {
             input.classList.add('presente');
             status.push('presente');
-            status_do_jogo = false;
         } else {
             input.classList.add('ausente');
             status.push('ausente');
-            status_do_jogo = false;
         }
     });
 
-    // Atualiza a tentativa se o jogo não terminou
-    if(!status_do_jogo){
-        estadoDoJogo[tentativaAtual] = status;
+    // Verifica se o jogo foi vencido (todas as 5 letras corretas)
+    let jogoVencido = letrasCorretas === 5;
+    
+    if (jogoVencido) {
+        const palavraCompleta = palavraSecreta.join('');
+        alert(`Parabéns! Você acertou o comando secreto: ${palavraCompleta}!`);
     }
 
-    return status_do_jogo;
+    // Atualiza a tentativa
+    estadoDoJogo[tentativaAtual] = status;
+
+    return jogoVencido;
 }
 
 // Função que re-inicializa uma linha
